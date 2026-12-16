@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SubtitleUtf8Fixer.Core/SubtitleUtf8Fixer.Core.csproj" />
+    <Project Path="src/SubtitleUtf8Fixer.Service/SubtitleUtf8Fixer.Service.csproj" />
+    <Project Path="src/SubtitleUtf8Fixer.Tray/SubtitleUtf8Fixer.Tray.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SubtitleUtf8Fixer.Core.Tests/SubtitleUtf8Fixer.Core.Tests.csproj" />
+  </Folder>
+</Solution>
